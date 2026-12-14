@@ -1,0 +1,152 @@
+
+/* Page basics */
+
+body {
+  background-color: #efece6;
+  color: #111111;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  margin: 0;
+}
+
+a {
+  color: #d7263d;
+}
+
+
+/* Headline area */
+
+.header {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #111111;
+  color: white;
+  padding: 40px;
+  border-bottom: 10px solid #d7263d;
+}
+
+.kicker {
+  color: #d7263d;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+}
+
+h1 {
+  font-family: Impact, sans-serif;
+  font-size: 52px;
+  font-weight: normal;
+}
+
+.dek {
+  font-style: italic;
+  font-size: 22px;
+}
+
+.byline {
+  font-family: "Courier New", monospace;
+  color: #bbbbbb;
+}
+
+
+/* Story text */
+
+.story {
+  max-width: 660px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 20px;
+}
+
+h2 {
+  font-family: "Courier New", monospace;
+  background-color: #111111;
+  color: white;
+  padding: 10px;
+  border-left: 8px solid #d7263d;
+  margin-top: 50px;
+}
+
+.pullquote {
+  font-family: Impact, sans-serif;
+  font-size: 30px;
+  color: #d7263d;
+  text-align: center;
+  border-top: 3px solid #111111;
+  border-bottom: 3px solid #111111;
+  padding: 20px 10px;
+}
+
+
+/* Key numbers boxes (CSS Grid) */
+
+.numbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.stat {
+  background-color: white;
+  border: 2px solid #111111;
+  padding: 15px;
+}
+
+.stat-number {
+  font-family: Impact, sans-serif;
+  font-size: 48px;
+  color: #d7263d;
+  margin: 0;
+}
+
+.stat-label {
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+}
+
+
+/* Datawrapper charts */
+
+.chart {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 15px;
+  border: 2px solid #111111;
+  border-top: 8px solid #d7263d;
+}
+
+.chart iframe {
+  width: 100%;
+}
+
+
+/* Footer */
+
+.footer {
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #111111;
+  color: #bbbbbb;
+  font-family: "Courier New", monospace;
+  font-size: 14px;
+  padding: 30px 40px;
+}
+
+
+/* Smaller screens */
+
+@media (max-width: 700px) {
+  .numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}
